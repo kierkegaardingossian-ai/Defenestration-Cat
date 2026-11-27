@@ -9,6 +9,7 @@ provisionally:
 
 ## SECOND WEDNESDAY of every month at 10AM CST
 
+ideology - here (DeeFenny Ganda) and [here](https://www.youtube.com/watch?v=0U1MkSQ_Hy0&list=PLBMuRIGEBXlQ&index=9&pp=iAQB8AUB) and [here](https://www.youtube.com/watch?v=ybkEa5JYCSc&list=PLBMuRIGEBXlQ&index=12&pp=iAQB8AUB0gcJCUYIAYcqIYzv)
 
 if you can't make it yourself - 
 mediate.  Send a delegate.
